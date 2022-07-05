@@ -1,3 +1,4 @@
 # Welcome to the Project-Anuvaad Playbook!
 
 1. [Solution Architecture ](https://github.com/project-anuvaad/anuvaad/wiki/Project-Solution)
+2. [Technology Stack ] (https://github.com/project-anuvaad/anuvaad/wiki/Technology-Stack)
