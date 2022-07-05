@@ -2,3 +2,4 @@
 
 1. [Solution Architecture ](https://github.com/project-anuvaad/anuvaad/wiki/Project-Solution)
 2. [Technology Stack ](https://github.com/project-anuvaad/anuvaad/wiki/Technology-Stack)
+3. [Components ] (https://github.com/project-anuvaad/anuvaad/wiki/Components)
