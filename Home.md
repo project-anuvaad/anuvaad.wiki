@@ -6,3 +6,4 @@
 4. [NMT Inference](https://github.com/project-anuvaad/anuvaad/wiki/NMT-Inference)
 5. [Anuvaad Workflow Manager](https://github.com/project-anuvaad/anuvaad/wiki/Anuvaad-Workflow-Manager)
 6. [UI views](https://github.com/project-anuvaad/anuvaad/wiki/UI-Views)
+7. [Anuvaad Specifications](https://github.com/project-anuvaad/anuvaad/wiki/Anuvaad-Specifications)
