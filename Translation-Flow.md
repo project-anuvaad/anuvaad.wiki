@@ -14,4 +14,19 @@ Source code -> [Zuul service -source code](https://github.com/project-anuvaad/an
 
 This microservice is served with multiple APIs to manage the User and Admin side functionalities in Anuvaad. 
 
-[Api contract](https://github.com/project-anuvaad/anuvaad/blob/master/anuvaad-api/anuvaad-user-management/user-management/docs/ums_contract.yaml)
+[Api contract](https://github.com/project-anuvaad/anuvaad/blob/user-management_feature/anuvaad-api/anuvaad-user-management/user-management/docs/ums_contract.yaml)
+
+
+
+
+
+# Content Handler -Service
+
+This microservice is served with multiple APIs to handle and retrieve back the contents (final result) of files translated in the Anuvaad system. 
+
+Api Contract : <https://github.com/project-anuvaad/anuvaad/blob/develop/anuvaad-etl/anuvaad-extractor/content-handler/docs/content-handler-api-contract.yml>
+
+Source Code : Content Handler is a REST API service written and developed in Python(Python 3.7)  with the Flask (Flask1.1.2) framework.
+
+<https://github.com/project-anuvaad/anuvaad/tree/develop/anuvaad-etl/anuvaad-extractor/content-handler>
+
