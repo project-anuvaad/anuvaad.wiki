@@ -14,4 +14,4 @@ Source code -> [Zuul service -source code](https://github.com/project-anuvaad/an
 
 This microservice is served with multiple APIs to manage the User and Admin side functionalities in Anuvaad. 
 
-[Api contract](https://github.com/project-anuvaad/anuvaad/blob/user-management_feature/anuvaad-api/anuvaad-user-management/user-management/docs/ums_contract.yaml)
+[Api contract](https://github.com/project-anuvaad/anuvaad/blob/master/anuvaad-api/anuvaad-user-management/user-management/docs/ums_contract.yaml)
