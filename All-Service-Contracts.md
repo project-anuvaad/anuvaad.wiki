@@ -63,3 +63,43 @@ This microservice is served with multiple APIs to handle and retrieve back the c
 
 # Digitization
 
+## [WORD-DETECTOR](https://github.com/project-anuvaad/anuvaad/tree/master/anuvaad-etl/anuvaad-extractor/document-processor/word-detector/craft)
+
+[WORD-DETECTOR-CONTRACT](https://github.com/project-anuvaad/anuvaad/blob/master/anuvaad-etl/anuvaad-extractor/document-processor/word-detector/craft/doc/word-detector-craft-api-contract.yml)
+
+Input as pdf or image
+If input is pdf , then convert pdf into images
+Use custom prima line model to line detection in the image
+Return list of pages and each page includes a list of lines, it also includes page information(page path, page resolution).
+
+## [LAYOUT-DETECTOR](https://github.com/project-anuvaad/anuvaad/tree/master/anuvaad-etl/anuvaad-extractor/document-processor/layout-detector/prima)
+
+[LAYOUT-DETECTOR-CONTRACT](https://github.com/project-anuvaad/anuvaad/blob/master/anuvaad-etl/anuvaad-extractor/document-processor/layout-detector/prima/doc/page-layout-prima-api-contract.yml)
+
+Output of word detector as an input.
+Use a prima layout model for layout detection in the image.
+Layout classes:  Paragraph, Image, Table, Footer, Header, Maths formula
+Return list of pages and each page includes a list of layouts and  list of lines.
+
+## [BLOCK-SEGMENTER](https://github.com/project-anuvaad/anuvaad/tree/master/anuvaad-etl/anuvaad-extractor/document-processor/block-segmenter)
+
+[BLOCK-SEGMENTER-CONTRACT](https://github.com/project-anuvaad/anuvaad/blob/master/anuvaad-etl/anuvaad-extractor/document-processor/block-segmenter/docs/block-sementer-api-contract.yml)
+
+Output of layout detector as an input.
+Collation of line and word at layout level
+
+## [GOOGLE-VISION](https://github.com/project-anuvaad/anuvaad/tree/master/anuvaad-etl/anuvaad-extractor/document-processor/gv-document-digitization)
+
+[GOOGLE-VISION-CONTRACT](https://github.com/project-anuvaad/anuvaad/blob/master/anuvaad-etl/anuvaad-extractor/document-processor/gv-document-digitization/doc/gv-document-digitize-api-contract.yaml)
+
+Output of block segmenter as an input.
+Use google vision as OCR engine.
+Text collation at word,line and paragraph level.
+
+## [TESSERACT](https://github.com/project-anuvaad/anuvaad/tree/master/anuvaad-etl/anuvaad-extractor/document-processor/ocr/tesseract)
+
+[TESSERACT-CONTRACT](https://github.com/project-anuvaad/anuvaad/blob/master/anuvaad-etl/anuvaad-extractor/document-processor/ocr/tesseract/doc/ocr-tesseract-api-contract.yml)
+
+Output of block segmenter as an input.
+Use Anuvaad ocr model as OCR engine.
+Text collation at word,line and paragraph level.
