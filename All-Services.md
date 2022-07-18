@@ -131,6 +131,8 @@ Text collation at word,line and paragraph level.
 
 [OCR-TOKENISER-CONTRCAT](https://github.com/project-anuvaad/anuvaad/blob/master/anuvaad-etl/anuvaad-extractor/sentence_ocr/sentence/docs/sentence-api-contarct.yml)
 
+This  service is used to tokenise the input paragraphs received into independently translatable sentences which can be consumed by downstream services to translate the entire input.Regular expressions and specific libraries such as Nltk are being  used to build this tokeniser.
+
 ## [OCR-CONTENT-HANDLER](https://github.com/project-anuvaad/anuvaad/tree/master/anuvaad-etl/anuvaad-extractor/ocr-content-handler)
 
 [OCR-CONTENT-HANDLER-CONTRACT](https://github.com/project-anuvaad/anuvaad/blob/master/anuvaad-etl/anuvaad-extractor/ocr-content-handler/docs/ocr-contenthandler-api-contract.yml)
