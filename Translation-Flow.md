@@ -30,3 +30,36 @@ Source Code : Content Handler is a REST API service written and developed in Pyt
 
 <https://github.com/project-anuvaad/anuvaad/tree/develop/anuvaad-etl/anuvaad-extractor/content-handler>
 
+**_File Content Modules_**
+
+`SaveFileContent` : API to save translated documents, the json request object is generated from block-merger and later updated by tokenizer and translator. This API is being used internally.
+
+`GetFileContent` :API to fetch back the documents, the response object would be an array of pages.
+
+`UpdateFileContent` :To update the block content; triggered on split, merge, re-translate operations.
+
+`SaveFileContentReferences`:Internal API to store s3 link references to translated documents ( on docx flow).
+
+`GetFileContentReferences` :API to fetch back the s3 link for docx files.
+
+`SaveSentence` : API to store user translations. 
+
+`FetchSentence` : Bulk API to fetch back sentences.
+
+`SentenceStatistics` : Returns the statistics [Bleu score, sentence/word count, average time spent] for the translated document.
+
+`GetUserTranslatedSentence` : API to fetch back the user translations. Used on “Sentence Memory” feature. Used internally.
+
+___Dictionary/Word Modules___
+
+`UpsertWord` : API to insert words in the dictionary. RBAC enabled for ADMIN alone.
+
+`GetWord` : API to get back word translations.
+
+
+
+
+
+
+
+
