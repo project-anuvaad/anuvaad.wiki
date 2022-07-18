@@ -139,3 +139,18 @@ This  service is used to tokenise the input paragraphs received into independent
 
 This microservice is served with multiple APIs to handle and manipulate the digitized data from anuvaad-gv-document-digitize which is part of the Anuvaad system. This service is functionally similar to the Content Handler service but differs since the output document (digitized doc) structure varies.
 
+
+## [ALIGNER](https://github.com/project-anuvaad/anuvaad/tree/master/anuvaad-etl/anuvaad-extractor/aligner)
+
+[ALIGNER-CONTRACT](https://github.com/project-anuvaad/anuvaad/blob/master/anuvaad-etl/anuvaad-extractor/aligner/docs/etl-aligner-api-contract.yml)
+
+This Module is for “aligning” or simply, finding similar sentence pairs from two lists of sentences, preferably in different languages.
+The service is dependent on the file uploader and workflow manager (WFM) services.
+Aligner service is based on Google’s LaBse model and FB’s FAISS algorithm. It accepts two files as inputs, from which two lists of sentences are collected. LaBse Embeddings are calculated for each of the sentences in the list. Cosine similarity between embeddings is calculated to find meaningfully similar sentence pairs. Faiss algorithm is used to fasten up the whole process dramatically.
+
+## [DOCUMENT-CONVERTER](https://github.com/project-anuvaad/anuvaad/tree/master/anuvaad-etl/anuvaad-extractor/document-converter)
+
+[DOCUMENT-CONVERTER-CONTRACT](https://github.com/project-anuvaad/anuvaad/blob/master/anuvaad-etl/anuvaad-extractor/document-converter/docs/document-converter-api-contract.yml)
+
+This microservice is intended to generate the final document after translation and digitization. This currently supports pdf, txt, xlsx document generation.
+
