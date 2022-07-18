@@ -60,3 +60,6 @@ Next, Translator appends these translations back to the JSON file received from 
 [CONTENT-HANDLER](https://github.com/project-anuvaad/anuvaad/blob/master/anuvaad-etl/anuvaad-extractor/content-handler/docs/content-handler-api-contract.yml)
 
 This microservice is served with multiple APIs to handle and retrieve back the contents (final result) of files translated in the Anuvaad system. 
+
+# Digitization
+
