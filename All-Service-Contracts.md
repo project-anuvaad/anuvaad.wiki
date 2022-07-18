@@ -22,6 +22,7 @@ Two Main Flows:
 
 # Translation
 ## [FILE-UPLOADER](https://github.com/project-anuvaad/anuvaad/tree/master/anuvaad-etl/anuvaad-extractor/file-uploader)
+
 [FILE-UPLOADER-CONTRACT](https://github.com/project-anuvaad/anuvaad/blob/master/anuvaad-etl/anuvaad-extractor/file-uploader/docs/file-handler-api-contract.yml)
 
 The User Uploads the file and in return the file will be stored in the samba share for further api's to access them.
@@ -33,11 +34,29 @@ This micro service, which in turn is a Kafka consumer service, consumes the inpu
 
 ### If Document format is .pdf then Block-merger will be used for OCR on the document.
 ## [BLOCK-MERGER](https://github.com/project-anuvaad/anuvaad/tree/master/anuvaad-etl/anuvaad-extractor/block-merger)
+
 [BLOCK-MERGER-CONTRACT](https://github.com/project-anuvaad/anuvaad/blob/master/anuvaad-etl/anuvaad-extractor/block-merger/docs/block-merger-api-contarct.yml)
+
+It is used to extract text from a digital document in a structured format(paragraph,image,table) which is then used for translation purposes.
 
 ### If Document format is .docx or .pptx then File-Translator service will be used.
 ## [FILE-TRANSLATOR](https://github.com/project-anuvaad/anuvaad/tree/master/anuvaad-etl/anuvaad-extractor/file_translator)
+
 This microservice is served with multiple APIs to transform the data in the file to form JSON file and download the translated files of type docx, pptx, and html. 
 
+## [TOKENISER](https://github.com/project-anuvaad/anuvaad/tree/master/anuvaad-etl/anuvaad-extractor/sentence)
+
+[TOKENISER-CONTRACT](https://github.com/project-anuvaad/anuvaad/blob/master/anuvaad-etl/anuvaad-extractor/sentence/docs/sentence-api-contarct.yml)
 
 
+## [TRANSLATOR](https://github.com/project-anuvaad/anuvaad/tree/master/anuvaad-etl/anuvaad-translator)
+
+
+Translator receives input from the tokeniser module, the input is a JSON file that contains tokenised sentences. These tokenised sentences are extracted from the JSON file and then sent to NMT over kafka for translation. NMT expects a batch of ‘n’ sentences in one request, Translator created ‘m’ no of batches of ‘n’ sentences each and pushes to the NMT input topic. In parallel it also listens to the NMT’s output topic to recieve the translation of the batches sent. Once, all the ‘m’ no of batches are received back from the NMT, the translation of the document is marked complete. 
+Next, Translator appends these translations back to the JSON file received from Tokeniser, The whole of this JSON which is now enriched with translations against every sentence is pushed to Content Handler via API, Content Handler then stores these translations.
+
+## [CONTENT-HANDLER](https://github.com/project-anuvaad/anuvaad/tree/master/anuvaad-etl/anuvaad-extractor/content-handler)
+
+[CONTENT-HANDLER](https://github.com/project-anuvaad/anuvaad/blob/master/anuvaad-etl/anuvaad-extractor/content-handler/docs/content-handler-api-contract.yml)
+
+This microservice is served with multiple APIs to handle and retrieve back the contents (final result) of files translated in the Anuvaad system. 
