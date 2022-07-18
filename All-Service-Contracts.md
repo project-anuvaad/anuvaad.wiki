@@ -14,3 +14,12 @@ Every use-case in Anuvaad is defined as a ‘Workflow’ in the WFM, These workf
 [USER-MAGAGEMENT-CONTRACT](https://github.com/project-anuvaad/anuvaad/blob/master/anuvaad-api/anuvaad-user-management/user-management/docs/ums_contract.yaml)
 
 This microservice is served with multiple APIs to manage the User and Admin side functionalities in Anuvaad. 
+
+### In Anuvaad All the service are talked through Workflow-manager by respective workflow codes defined for each service and communicating between these service are done by means of Kafka.
+Two Main Flows:
+1. Translation - Single/Multiple sentence Translation or Document (.pdf , .docx , .pptx) Translation.
+2. Digitization - OCR on (.pdf or Images).
+
+# Translation
+
+
