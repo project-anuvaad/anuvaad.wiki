@@ -103,3 +103,14 @@ Text collation at word,line and paragraph level.
 Output of block segmenter as an input.
 Use Anuvaad ocr model as OCR engine.
 Text collation at word,line and paragraph level.
+
+## [OCR-TOKENISER](https://github.com/project-anuvaad/anuvaad/tree/master/anuvaad-etl/anuvaad-extractor/sentence_ocr/sentence)
+
+[OCR-TOKENISER-CONTRCAT](https://github.com/project-anuvaad/anuvaad/blob/master/anuvaad-etl/anuvaad-extractor/sentence_ocr/sentence/docs/sentence-api-contarct.yml)
+
+## [OCR-CONTENT-HANDLER](https://github.com/project-anuvaad/anuvaad/tree/master/anuvaad-etl/anuvaad-extractor/ocr-content-handler)
+
+[OCR-CONTENT-HANDLER-CONTRACT](https://github.com/project-anuvaad/anuvaad/blob/master/anuvaad-etl/anuvaad-extractor/ocr-content-handler/docs/ocr-contenthandler-api-contract.yml)
+
+This microservice is served with multiple APIs to handle and manipulate the digitized data from anuvaad-gv-document-digitize which is part of the Anuvaad system. This service is functionally similar to the Content Handler service but differs since the output document (digitized doc) structure varies.
+
