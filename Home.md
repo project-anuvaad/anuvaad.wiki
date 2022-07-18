@@ -8,6 +8,6 @@
 6. [UI views](https://github.com/project-anuvaad/anuvaad/wiki/UI-Views)
 7. [Anuvaad Specifications](https://github.com/project-anuvaad/anuvaad/wiki/Anuvaad-Specifications)
 8. [AI/ML Assets](https://github.com/project-anuvaad/anuvaad/wiki/AI-ML-Assets)
-9. [All Service Contracts](https://github.com/project-anuvaad/anuvaad/wiki/All-Services)
+9. [All Services and Contracts](https://github.com/project-anuvaad/anuvaad/wiki/All-Services)
 10. [Translation Flow](https://github.com/project-anuvaad/anuvaad/wiki/Translation-Flow)
 11. [Deployment](https://github.com/project-anuvaad/anuvaad/wiki/Deployment)
