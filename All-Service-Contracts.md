@@ -21,6 +21,22 @@ Two Main Flows:
 2. Digitization - OCR on (.pdf or Images).
 
 # Translation
+
+if pdf document:
+FILE-UPLOADER -> FILE-CONVERTER -> BLOCK-MERGER -> TOKENISER -> TRANSLATOR -> CONTENT-HANDLER
+if docx and pptx:
+FILE-UPLOADER -> FILE-TRANSLATOR -> TOKENISER -> TRANSLATOR -> CONTENT-HANDLER
+
+# Digitization
+
+V1.0
+FILE-UPLOADER -> FILE-CONVERTER -> GOOGLE-VISION-OCR -> OCR-TOKENISER -> OCR-CONTENT-HANDLER
+V1.5
+FILE-UPLOADER -> FILE-CONVERTER -> WORD-DETECTOR -> LAYOUT-DETECTOR -> BLOCK-DEGMENTER -> GOOGLE-VISION-OCR -> OCR-TOKENISER -> OCR-CONTENT-HANDLER
+V2.0
+FILE-UPLOADER -> FILE-CONVERTER -> WORD-DETECTOR -> LAYOUT-DETECTOR -> BLOCK-DEGMENTER -> TESSERACT-OCR -> OCR-TOKENISER -> OCR-CONTENT-HANDLER
+
+
 ## [FILE-UPLOADER](https://github.com/project-anuvaad/anuvaad/tree/master/anuvaad-etl/anuvaad-extractor/file-uploader)
 
 [FILE-UPLOADER-CONTRACT](https://github.com/project-anuvaad/anuvaad/blob/master/anuvaad-etl/anuvaad-extractor/file-uploader/docs/file-handler-api-contract.yml)
@@ -48,9 +64,10 @@ This microservice is served with multiple APIs to transform the data in the file
 
 [TOKENISER-CONTRACT](https://github.com/project-anuvaad/anuvaad/blob/master/anuvaad-etl/anuvaad-extractor/sentence/docs/sentence-api-contarct.yml)
 
+This  service is used to tokenise the input paragraphs received into independently translatable sentences which can be consumed by downstream services to translate the entire input.Regular expressions and specific libraries such as Nltk are being  used to build this tokeniser.
+
 
 ## [TRANSLATOR](https://github.com/project-anuvaad/anuvaad/tree/master/anuvaad-etl/anuvaad-translator)
-
 
 Translator receives input from the tokeniser module, the input is a JSON file that contains tokenised sentences. These tokenised sentences are extracted from the JSON file and then sent to NMT over kafka for translation. NMT expects a batch of ‘n’ sentences in one request, Translator created ‘m’ no of batches of ‘n’ sentences each and pushes to the NMT input topic. In parallel it also listens to the NMT’s output topic to recieve the translation of the batches sent. Once, all the ‘m’ no of batches are received back from the NMT, the translation of the document is marked complete. 
 Next, Translator appends these translations back to the JSON file received from Tokeniser, The whole of this JSON which is now enriched with translations against every sentence is pushed to Content Handler via API, Content Handler then stores these translations.
@@ -60,8 +77,6 @@ Next, Translator appends these translations back to the JSON file received from 
 [CONTENT-HANDLER](https://github.com/project-anuvaad/anuvaad/blob/master/anuvaad-etl/anuvaad-extractor/content-handler/docs/content-handler-api-contract.yml)
 
 This microservice is served with multiple APIs to handle and retrieve back the contents (final result) of files translated in the Anuvaad system. 
-
-# Digitization
 
 ## [WORD-DETECTOR](https://github.com/project-anuvaad/anuvaad/tree/master/anuvaad-etl/anuvaad-extractor/document-processor/word-detector/craft)
 
@@ -88,17 +103,17 @@ Return list of pages and each page includes a list of layouts and  list of lines
 Output of layout detector as an input.
 Collation of line and word at layout level
 
-## [GOOGLE-VISION](https://github.com/project-anuvaad/anuvaad/tree/master/anuvaad-etl/anuvaad-extractor/document-processor/gv-document-digitization)
+## [GOOGLE-VISION-OCR](https://github.com/project-anuvaad/anuvaad/tree/master/anuvaad-etl/anuvaad-extractor/document-processor/gv-document-digitization)
 
-[GOOGLE-VISION-CONTRACT](https://github.com/project-anuvaad/anuvaad/blob/master/anuvaad-etl/anuvaad-extractor/document-processor/gv-document-digitization/doc/gv-document-digitize-api-contract.yaml)
+[GOOGLE-VISION-OCR-CONTRACT](https://github.com/project-anuvaad/anuvaad/blob/master/anuvaad-etl/anuvaad-extractor/document-processor/gv-document-digitization/doc/gv-document-digitize-api-contract.yaml)
 
 Output of block segmenter as an input.
 Use google vision as OCR engine.
 Text collation at word,line and paragraph level.
 
-## [TESSERACT](https://github.com/project-anuvaad/anuvaad/tree/master/anuvaad-etl/anuvaad-extractor/document-processor/ocr/tesseract)
+## [TESSERACT-OCR](https://github.com/project-anuvaad/anuvaad/tree/master/anuvaad-etl/anuvaad-extractor/document-processor/ocr/tesseract)
 
-[TESSERACT-CONTRACT](https://github.com/project-anuvaad/anuvaad/blob/master/anuvaad-etl/anuvaad-extractor/document-processor/ocr/tesseract/doc/ocr-tesseract-api-contract.yml)
+[TESSERACT-OCR-CONTRACT](https://github.com/project-anuvaad/anuvaad/blob/master/anuvaad-etl/anuvaad-extractor/document-processor/ocr/tesseract/doc/ocr-tesseract-api-contract.yml)
 
 Output of block segmenter as an input.
 Use Anuvaad ocr model as OCR engine.
