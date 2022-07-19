@@ -31,3 +31,5 @@ API redirection configuration is provided in the application.properties: https:/
 
 Variables of the application.properties are defined here: https://github.com/Netflix/zuul
 This is common across all Zuul implementations.
+
+![ZUUL-ARCHITECTURE](https://github.com/project-anuvaad/anuvaad/blob/tokenize_feature/anuvaad-documentation/images/Zuul/Zuul_Arch.png)
