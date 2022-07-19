@@ -12,5 +12,5 @@
 10. [Anuvaad Specifications](https://github.com/project-anuvaad/anuvaad/wiki/Anuvaad-Specifications)
 11. [AI/ML Assets](https://github.com/project-anuvaad/anuvaad/wiki/AI-ML-Assets)
 12. [All Services and Contracts](https://github.com/project-anuvaad/anuvaad/wiki/All-Services)
-13. [API-CATALOG](https://github.com/project-anuvaad/anuvaad/wiki/API-Catalog)
+13. [API-Catalog](https://github.com/project-anuvaad/anuvaad/wiki/API-Catalog)
 14. [Deployment](https://github.com/project-anuvaad/anuvaad/wiki/Deployment)
