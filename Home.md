@@ -7,7 +7,7 @@
 5. [Anuvaad Workflow Manager](https://github.com/project-anuvaad/anuvaad/wiki/Anuvaad-Workflow-Manager)
 6. [Anuvaad Module Config Guidelines](https://github.com/project-anuvaad/anuvaad/wiki/Anuvaad-Module-Config-Guidelines)
 7. [NMT Inference](https://github.com/project-anuvaad/anuvaad/wiki/NMT-Inference)
-8. [Anuvaad Translator](https://github.com/project-anuvaad/anuvaad/wiki/Anuvaad Translator) 
+8. [Anuvaad Translator](https://github.com/project-anuvaad/anuvaad/wiki/Anuvaad-Translator) 
 9. [UI views](https://github.com/project-anuvaad/anuvaad/wiki/UI-Views)
 10. [Anuvaad Specifications](https://github.com/project-anuvaad/anuvaad/wiki/Anuvaad-Specifications)
 11. [AI/ML Assets](https://github.com/project-anuvaad/anuvaad/wiki/AI-ML-Assets)
