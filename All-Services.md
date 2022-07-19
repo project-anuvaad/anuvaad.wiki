@@ -56,14 +56,14 @@ The User Uploads the file and in return the file will be stored in the samba sha
 
 This micro service, which in turn is a Kafka consumer service, consumes the input files and converts them into PDF. Best results are obtained only for the file formats supported by Libreoffice. 
 
-### If Document format is .pdf then Block-merger will be used for OCR on the document.
+**If Document format is .pdf then Block-merger will be used for OCR on the document.**
 ## [BLOCK-MERGER](https://github.com/project-anuvaad/anuvaad/tree/master/anuvaad-etl/anuvaad-extractor/block-merger)
 
 [BLOCK-MERGER-CONTRACT](https://github.com/project-anuvaad/anuvaad/blob/master/anuvaad-etl/anuvaad-extractor/block-merger/docs/block-merger-api-contarct.yml)
 
 It is used to extract text from a digital document in a structured format(paragraph,image,table) which is then used for translation purposes.
 
-### If Document format is .docx or .pptx then File-Translator service will be used.
+**If Document format is .docx or .pptx then File-Translator service will be used.**
 ## [FILE-TRANSLATOR](https://github.com/project-anuvaad/anuvaad/tree/master/anuvaad-etl/anuvaad-extractor/file_translator)
 
 This microservice is served with multiple APIs to transform the data in the file to form JSON file and download the translated files of type docx, pptx, and html. 
