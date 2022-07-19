@@ -15,10 +15,12 @@ Every use-case in Anuvaad is defined as a ‘Workflow’ in the WFM, These workf
 
 This microservice is served with multiple APIs to manage the User and Admin side functionalities in Anuvaad. 
 
-### In Anuvaad All the service are talked through Workflow-manager by respective workflow configs defined for each service and communicating between these service are done by means of Kafka.
-Two Main Flows:
-1. Translation - Single/Multiple sentence Translation or Document (.pdf , .docx , .pptx) Translation.
-2. Digitization - OCR on (.pdf or Images).
+**In Anuvaad All the service are talked through Workflow-manager by respective workflow configs defined for each service and communicating between these service are done by means of Kafka.**
+**Two Main Flows:**
+
+**1. Translation - Single/Multiple sentence Translation or Document (.pdf , .docx , .pptx) Translation.**
+
+**2. Digitization - OCR on (.pdf or Images).**
 
 # Translation
 
