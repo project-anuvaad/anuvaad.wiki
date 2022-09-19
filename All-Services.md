@@ -1,7 +1,8 @@
-**In Anuvaad All the service are talked through Workflow-manager by respective workflow configs defined for each service and communicating between these service are done by means of Kafka.**
+**In Anuvaad All the service are talked through Workflow-manager by respective workflow configs defined for each service and communicating between these service are done by means of Kafka.
+Each services has its own functionality and are not dependent to predecessor services outputs.**
 **Two Main Flows:**
 
-**1. Translation - Single/Multiple sentence Translation or Document (.pdf , .docx , .pptx) Translation.**
+**1. Translation - Single/Block Translation or Document (.pdf , .docx , .pptx) Translation.**
 
 **2. Digitization - OCR on (.pdf or Images).**
 
