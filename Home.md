@@ -15,4 +15,3 @@
 13. [API-Catalog](https://github.com/project-anuvaad/anuvaad/wiki/API-Catalog)
 14. [Deployment](https://github.com/project-anuvaad/anuvaad/wiki/Deployment)
 15. [ULCA-ANUVAAD Testing Startergies](https://github.com/project-anuvaad/anuvaad/wiki/ULCA-ANUVAAD Testing Stratergies)
-
