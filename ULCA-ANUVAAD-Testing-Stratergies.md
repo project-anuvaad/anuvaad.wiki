@@ -250,3 +250,80 @@ C_001 | copy the job id | Verify user is able to copy job id once the file conve
   |   |   |   |   |  
   |   |   |   |   |  
 
+
+admin(login) | signin-sign-out | Verify the UI of Create an account page |  
+-- | -- | -- | --
+admin(login) | signin-sign-out | Verify the functionality of SIgn Up. |  
+admin(login) | signin-sign-out | Verify the functionality of SIgn Up if user not entered the data in any text field. |  
+admin(login) | signin-sign-out | Verify the functionality of SIgn Up if user entered the invalid data in name text field. |  
+admin(login) | signin-sign-out | Verify the functionality of SIgn Up if user entered the invalid email in email text field. |  
+admin(login) | signin-sign-out | Verify the functionality of SIgn Up if user entered the invalid password in password text field. |  
+admin(login) | signin-sign-out | Verify the functionality of SIgn Up if entered valid confirm password is not matched with password. |  
+admin(login) | signin-sign-out | Verify the functionality of eye icon in password text field in sign up page. |  
+admin(login) | signin-sign-out | Verify the functionality of eye icon in password text field in sign up page. |  
+admin(login) | signin-sign-out | Verify the functionality Sign Up if user try to signup with existing name. |  
+admin(login) | signin-sign-out | Verify the functionality Sign Up if user try to signup with existing email id. |  
+admin(login) | signin-sign-out | Verify the functionality of sign in from signup page. |  
+admin(login) | signin-sign-out | Verify the functionality of verification link in Email Verification mail |  
+admin(login) | signin-sign-out | Verify the functionality of proceed to login in Registration confirmed mail |  
+admin(login) | signin-sign-out | Verify the UI of Sign in page |  
+admin(login) | signin-sign-out | Verify the functionality of the Sign in. |  
+admin(login) | signin-sign-out | Verify the functionality of the Sign in if user try to login with invalid email id |  
+admin(login) | signin-sign-out | Verify the functionality of the Sign in if user try to login with invalid password |  
+admin(login) | signin-sign-out | Verify the functionality of the Sign in if user try to Sign in with not registered email id |  
+admin(login) | signin-sign-out | Verify the functionality of eye icon in password text field in Sign in page. |  
+admin(login) | signin-sign-out | Verify the functionality of eye icon in password text field in Sign in page. |  
+admin(login) | signin-sign-out | Verify the functionality of the Sign in if user not email id and password in respective fields. |  
+admin(login) | signin-sign-out | Verify the functionality of the Sign in if user not entered the email id in email text fields. |  
+admin(login) | signin-sign-out | Verify the functionality of the sign in if user not entered the password in password text fields. |  
+admin(login) | signin-sign-out | Verify the functionality of forgot password in Sign in page |  
+admin(login) | signin-sign-out | Verify the functionality of create new account in sign in page |  
+admin(login) | signin-sign-out | Verify the UI of Forgot Password page |  
+admin(login) | signin-sign-out | Verify the functionality of Forgot Password. |  
+admin(login) | signin-sign-out | Verify the functionality of Forgot Password if user click on send link button without entering the email id. |  
+admin(login) | signin-sign-out | Verify the functionality of Forgot Password if user try to Reset password with unregistered email id. |  
+admin(login) | signin-sign-out | Verify the functionality of Forgot Password if user try to Reset password with invalid email id. |  
+admin(login) | signin-sign-out | Verify the functionality of Back to Login in forgot password page |  
+admin(login) | signin-sign-out | Verify the functionality of Reset password link in Reset password mail. |  
+admin(login) | signin-sign-out | Verify the UI of Reset Password page |  
+admin(login) | signin-sign-out | Verify the functionality of Reset Password if user not entered the new password and confirm password. |  
+admin(login) | signin-sign-out | Verify the functionality of Reset Password if user not entered the new password. |  
+admin(login) | signin-sign-out | Verify the functionality of Reset Password if user not entered the confirm password. |  
+admin(login) | signin-sign-out | Verify the functionality of Reset Password if user entered invalid confirm password. |  
+admin(login) | signin-sign-out | Verify the functionality of Reset Password if user entered invalid new password. |  
+admin(login) | signin-sign-out | Verify the functionality of reset password, if entered valid confirm password is not matched with new password. |  
+admin(login) | signin-sign-out | Verify the functionality of eye icon in new password text field in reset password page. |  
+admin(login) | signin-sign-out | Verify the functionality of eye icon in password text field in reset password page. |  
+admin(login) | signin-sign-out | Verify the functionality of Back to Login in Reset Password page. |  
+  |   |   |  
+  | user details | verify the functionality of user details |  
+  | user details | verify the functionality of create user button |  
+  | user details | verify the create user is able to click |  
+  | user details | verify after clicking create user button ,it will navigate to create user page |  
+  | user details | verify the user is able see the below features in create user page: 1.name 2.Email id 3.Password  4.Roles 5.Organization 6.save button 7.reset |  
+  | user details | verify user is able to enter name in create user page |  
+  | user details | Verify user is able to enter email id in create user page |  
+  | user details | Verify user is able to select the "annotator "roles in create user page |  
+  | user details | verify user is able to select the "translator" roles in create user page |  
+  | user details | verify that user is able to select the organization in create user page |  
+  | user details | verify after entering all the features user is able to save |  
+  | user details | verify "save" button is able to click on create user page |  
+  | user details | verify "reset" button is able to click on create user page |  
+  | user details | verify user is able to see the user name in user details page |  
+  | user details | verify the user is able to do "active" and "inactive" action in user details page |  
+  | user details | verify the user is able see "reset password" button in action |  
+  | user details | verify user is able to click reset password button in user details page |  
+  | user details | verify user is able to enter password in after clicking reset password |  
+  | user details | verify user is able to see submit button in reset password |  
+  | user details | verify user is able to click submit button reset password page |  
+  | user details | verify user is able to click "cancel" button in reser password page |  
+  | user details | verify after resetting password confirmation pop up will appear in user details page |  
+  | user details | verify user is able to see "view user details " in action |  
+  | user details | verify user is able to click the "view user details" in user details page |  
+  | user details | verify user is able to see in search button in user details page |  
+  | user details | verify user is able to search user names in user details page |  
+  | user details | verify user is able to see following features in view coloums 1.User id 2.user name 3.Name  4.Email id  5.Roles 6.Organization 7.Timestamp |  
+  | user details | verify user is able to uncheck user id ,names,email id roles , organization, timestamp |  
+  | suggestion list | verify user is able to see suggestion list |  
+  | suggestion list | verify user is able to click suggestion list |  
+
