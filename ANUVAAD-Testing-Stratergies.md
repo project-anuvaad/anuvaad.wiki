@@ -1,4 +1,15 @@
+Agile Testcase Summary report 
 
+
+The following pages of this document contains testcases of anuvaad.
+
+functionalities which are currently covered:
+1)translator login
+2)Admin login
+
+In translator login:- translation, digitization
+
+In admin login:- creation of users and org
 
 Testcase_id | Parent Feature | Feature | Senario | Status |  
 -- | -- | -- | -- | -- | --
